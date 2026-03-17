@@ -1,337 +1,490 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trieu Viet Hung | AI Engineer Portfolio</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <!-- Fonts: Cabinet Grotesk (Headers) & Geist (Body) -->
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,500,700,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
     <!-- Background Elements -->
     <div class="bg-shape bg-shape-1"></div>
     <div class="bg-shape bg-shape-2"></div>
 
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="nav-content">
-            <a href="#" class="logo">TVH.</a>
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+      <div class="nav-content">
+        <a href="#" class="logo">TVH.</a>
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
         </div>
+      </div>
     </nav>
 
     <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero section-padding">
-            <div class="container">
-                <div class="hero-content">
-                    <p class="greeting slide-up">Hello, I'm</p>
-                    <h1 class="name slide-up-delay-1">Trieu Viet Hung</h1>
-                    <h2 class="role slide-up-delay-2">
-                        <span class="text-gradient">AI Engineer</span> specializing in Computer Vision & MLOps
-                    </h2>
-                    <p class="hero-desc slide-up-delay-3">
-                        I build and deploy real-time deep learning solutions for manufacturing and surveillance sectors.
-                    </p>
-                    <div class="hero-cta slide-up-delay-4">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                    </div>
+      <!-- Hero Section -->
+      <section id="hero" class="hero section-padding">
+        <div class="container">
+          <div class="hero-content">
+            <p class="greeting slide-up">Hello, I'm</p>
+            <h1 class="name slide-up-delay-1">Trieu Viet Hung</h1>
+            <h2 class="role slide-up-delay-2">
+              <span class="text-gradient">AI Engineer</span> specializing in
+              Computer Vision & MLOps
+            </h2>
+            <p class="hero-desc slide-up-delay-3">
+              I build and deploy real-time deep learning solutions for
+              manufacturing and surveillance sectors.
+            </p>
+            <div class="hero-cta slide-up-delay-4">
+              <a href="#projects" class="btn btn-primary group">
+                View My Work
+                <div class="island-icon">
+                  <i class="ph ph-arrow-right"></i>
                 </div>
+              </a>
+              <a href="#contact" class="btn btn-secondary group">Contact Me</a>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- About & Skills Section -->
-        <section id="about" class="about section-padding">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <h2 class="section-title">About Me</h2>
-                    <div class="heading-line"></div>
+      <!-- About & Skills Section -->
+      <section id="about" class="about section-padding">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="heading-line"></div>
+          </div>
+
+          <div class="about-grid">
+            <div class="card-shell reveal-left">
+              <div class="about-text card-core">
+                <p>
+                  I am a performance-driven AI Engineer with over 3 years of
+                  experience specializing in Computer Vision and MLOps. I have a
+                  proven track record of developing and deploying real-time deep
+                  learning solutions for manufacturing and surveillance sectors.
+                </p>
+                <p>
+                  I am proficient in the full ML lifecycle—from model training
+                  with PyTorch to orchestrating scalable deployments using
+                  Docker Swarm, NVIDIA DeepStream, and Linux infrastructure. I
+                  am adept at optimizing inference pipelines for edge devices
+                  and building robust backend services with FastAPI.
+                </p>
+                <div class="contact-inline">
+                  <p><i class="ph ph-map-pin"></i> Hanoi, Vietnam</p>
+                  <p>
+                    <i class="ph ph-envelope-simple"></i>
+                    hungtrieu0701@gmail.com
+                  </p>
                 </div>
-                
-                <div class="about-grid">
-                    <div class="about-text glass-card reveal-left">
-                        <p>
-                            I am a performance-driven AI Engineer with over 3 years of experience specializing in Computer Vision and MLOps. I have a proven track record of developing and deploying real-time deep learning solutions for manufacturing and surveillance sectors.
-                        </p>
-                        <p>
-                            I am proficient in the full ML lifecycle—from model training with PyTorch to orchestrating scalable deployments using Docker Swarm, NVIDIA DeepStream, and Linux infrastructure. I am adept at optimizing inference pipelines for edge devices and building robust backend services with FastAPI.
-                        </p>
-                        <div class="contact-inline">
-                            <p><i class="fas fa-map-marker-alt"></i> Hanoi, Vietnam</p>
-                            <p><i class="fas fa-envelope"></i> hungtrieu0701@gmail.com</p>
-                        </div>
-                    </div>
-
-                    <div class="skills-container glass-card reveal-right">
-                        <h3 class="card-title">Technical Skills</h3>
-                        
-                        <div class="skill-category">
-                            <h4>AI & Deep Learning</h4>
-                            <div class="skill-tags">
-                                <span class="tag">PyTorch</span>
-                                <span class="tag">TensorFlow</span>
-                                <span class="tag">OpenCV</span>
-                                <span class="tag">NVIDIA DeepStream</span>
-                                <span class="tag">Ultralytics (YOLO)</span>
-                                <span class="tag">PaddleOCR</span>
-                                <span class="tag">TensorRT</span>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h4>MLOps & Infrastructure</h4>
-                            <div class="skill-tags">
-                                <span class="tag">Docker</span>
-                                <span class="tag">Linux</span>
-                                <span class="tag">AirFlow</span>
-                                <span class="tag">MLFlow</span>
-                                <span class="tag">MinIO</span>
-                                <span class="tag">Milvus</span>
-                                <span class="tag">Git</span>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h4>Languages & Backend</h4>
-                            <div class="skill-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">Java</span>
-                                <span class="tag">C++</span>
-                                <span class="tag">SQL</span>
-                                <span class="tag">Bash</span>
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">MongoDB</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+              </div>
             </div>
-        </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="experience section-padding">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <h2 class="section-title">Work Experience</h2>
-                    <div class="heading-line"></div>
+            <div class="card-shell reveal-right">
+              <div class="skills-container card-core">
+                <h3 class="card-title">Technical Skills</h3>
+
+                <div class="skill-category">
+                  <h4>AI & Deep Learning</h4>
+                  <div class="skill-tags">
+                    <span class="tag"
+                      ><i class="devicon-pytorch-original"></i> PyTorch</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-tensorflow-original"></i>
+                      TensorFlow</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-opencv-plain"></i> OpenCV</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-video-camera"></i> NVIDIA
+                      DeepStream</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-bounding-box"></i> Ultralytics
+                      (YOLO)</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-text-t"></i> PaddleOCR</span
+                    >
+                    <span class="tag"><i class="ph ph-cpu"></i> TensorRT</span>
+                  </div>
                 </div>
 
-                <div class="timeline">
-                    <div class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass-card hover-glow">
-                            <div class="timeline-header">
-                                <div>
-                                    <h3 class="job-role">AI Engineer</h3>
-                                    <h4 class="company">AI Academy Vietnam</h4>
-                                </div>
-                                <div class="timeline-date">
-                                    <span class="date-badge">Aug 2022 – Present</span>
-                                    <span class="location"><i class="fas fa-map-marker-alt"></i> Hanoi, Vietnam</span>
-                                </div>
-                            </div>
-                            <ul class="timeline-tasks">
-                                <li>Spearhead the development of end-to-end Computer Vision solutions for external clients, focusing on surveillance and automation.</li>
-                                <li>Optimize and fine-tune deep learning models for production, reducing inference latency and improving system stability on edge hardware.</li>
-                                <li>Deploy and maintain AI applications on Linux-based client infrastructure using Docker containers.</li>
-                                <li>Integrate third-party APIs and design microservices architectures to expand product capabilities.</li>
-                                <li>Collaborate with cross-functional teams (UX/UI) to integrate AI features and diagnose production issues to ensure high availability.</li>
-                            </ul>
-                        </div>
-                    </div>
+                <div class="skill-category">
+                  <h4>MLOps & Infrastructure</h4>
+                  <div class="skill-tags">
+                    <span class="tag"
+                      ><i class="devicon-docker-plain"></i> Docker</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-linux-plain"></i> Linux</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-apache-plain"></i> AirFlow</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-chart-line-up"></i> MLFlow</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-database"></i> MinIO</span
+                    >
+                    <span class="tag"
+                      ><i class="ph ph-database"></i> Milvus</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-git-plain"></i> Git</span
+                    >
+                  </div>
                 </div>
+
+                <div class="skill-category">
+                  <h4>Languages & Backend</h4>
+                  <div class="skill-tags">
+                    <span class="tag"
+                      ><i class="devicon-python-plain"></i> Python</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-java-plain"></i> Java</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-cplusplus-plain"></i> C++</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-mysql-plain"></i> SQL</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-bash-plain"></i> Bash</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-fastapi-plain"></i> FastAPI</span
+                    >
+                    <span class="tag"
+                      ><i class="devicon-mongodb-plain"></i> MongoDB</span
+                    >
+                  </div>
+                </div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects section-padding">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <h2 class="section-title">Key Projects</h2>
-                    <div class="heading-line"></div>
+      <!-- Experience Section -->
+      <section id="experience" class="experience section-padding">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="heading-line"></div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="card-shell hover-glow">
+                <div class="timeline-content card-core">
+                  <div class="timeline-header">
+                    <div>
+                      <h3 class="job-role">AI Engineer</h3>
+                      <h4 class="company">AI Academy Vietnam</h4>
+                    </div>
+                    <div class="timeline-date">
+                      <span class="date-badge">Aug 2022 – Present</span>
+                      <span class="location"
+                        ><i class="ph ph-map-pin"></i> Hanoi, Vietnam</span
+                      >
+                    </div>
+                  </div>
+                  <ul class="timeline-tasks">
+                    <li>
+                      Spearhead the development of end-to-end Computer Vision
+                      solutions for external clients, focusing on surveillance
+                      and automation.
+                    </li>
+                    <li>
+                      Optimize and fine-tune deep learning models for
+                      production, reducing inference latency and improving
+                      system stability on edge hardware.
+                    </li>
+                    <li>
+                      Deploy and maintain AI applications on Linux-based client
+                      infrastructure using Docker containers.
+                    </li>
+                    <li>
+                      Integrate third-party APIs and design microservices
+                      architectures to expand product capabilities.
+                    </li>
+                  </ul>
                 </div>
-
-                <div class="project-grid">
-                    <!-- Project 1 -->
-                    <div class="project-card glass-card reveal-up">
-                        <div class="project-header">
-                            <i class="fas fa-robot project-icon"></i>
-                            <span class="project-date">Feb 2026 – Present</span>
-                        </div>
-                        <h3 class="project-title">AI / MLOps Pipeline</h3>
-                        <p class="project-desc">
-                            Architected an MLOps pipeline for the continuous training and automated fine-tuning of YOLO object detection models. Established automated feedback loops for edge-case data.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">MLOps</span>
-                            <span class="tag">YOLO</span>
-                            <span class="tag">Label Studio</span>
-                            <span class="tag">MinIO</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 2 -->
-                    <div class="project-card glass-card reveal-up" style="transition-delay: 100ms;">
-                        <div class="project-header">
-                            <i class="fas fa-file-invoice project-icon"></i>
-                            <span class="project-date">Aug 2025 – Present</span>
-                        </div>
-                        <h3 class="project-title">Intelligent Document Processing (IDP)</h3>
-                        <p class="project-desc">
-                            Engineered an automated OCR pipeline to digitize and index high volumes of scanned documents. Built a scalable FastAPI backend for concurrent file uploads.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">Python</span>
-                            <span class="tag">FastAPI</span>
-                            <span class="tag">VietOCR</span>
-                            <span class="tag">DeepSeek-OCR</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 3 -->
-                    <div class="project-card glass-card reveal-up" style="transition-delay: 200ms;">
-                        <div class="project-header">
-                            <i class="fas fa-video project-icon"></i>
-                            <span class="project-date">Jan 2024 – Present</span>
-                        </div>
-                        <h3 class="project-title">Video Management System</h3>
-                        <p class="project-desc">
-                            Architected a comprehensive AI surveillance system implementing Fire/Smoke Detection, PPE Compliance, and Human Action Recognition.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">PyTorch</span>
-                            <span class="tag">NVIDIA DeepStream</span>
-                            <span class="tag">Linux</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 4 -->
-                    <div class="project-card glass-card reveal-up">
-                        <div class="project-header">
-                            <i class="fas fa-users project-icon"></i>
-                            <span class="project-date">Feb 2024 – Jun 2024</span>
-                        </div>
-                        <h3 class="project-title">Face Attendance System (FAIA)</h3>
-                        <p class="project-desc">
-                            Developed a mass attendance system for factories capable of recognizing 500+ employees using Milvus for rapid face matching and Anti-Spoofing algorithms.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">PyTorch</span>
-                            <span class="tag">Docker</span>
-                            <span class="tag">Milvus</span>
-                        </div>
-                    </div>
-
-                    <!-- Project 5 -->
-                    <div class="project-card glass-card reveal-up" style="transition-delay: 100ms;">
-                        <div class="project-header">
-                            <i class="fas fa-car project-icon"></i>
-                            <span class="project-date">May 2023 – Mar 2024</span>
-                        </div>
-                        <h3 class="project-title">Vehicle Detection System (VDS)</h3>
-                        <p class="project-desc">
-                            Built a traffic monitoring solution for highway surveillance, featuring vehicle counting, classification, and speed estimation.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">TorchServe</span>
-                            <span class="tag">MongoDB</span>
-                            <span class="tag">PyQT5</span>
-                        </div>
-                    </div>
-
-                     <!-- Project 6 -->
-                    <div class="project-card glass-card reveal-up" style="transition-delay: 200ms;">
-                        <div class="project-header">
-                            <i class="fas fa-file-contract project-icon"></i>
-                            <span class="project-date">Feb 2024 – Apr 2024</span>
-                        </div>
-                        <h3 class="project-title">Customs Declaration Extraction</h3>
-                        <p class="project-desc">
-                            Automated data entry from customs forms parsing unstructured text into structured JSON formats for database entry.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tag">PaddleOCR</span>
-                            <span class="tag">OpenCV</span>
-                        </div>
-                    </div>
-                </div>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- Education -->
-        <section class="education section-padding">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <h2 class="section-title">Education & Awards</h2>
-                    <div class="heading-line"></div>
+      <!-- Projects Section -->
+      <section id="projects" class="projects section-padding">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 class="section-title">Key Projects</h2>
+            <div class="heading-line"></div>
+          </div>
+          <div class="project-grid">
+            <!-- Project 1 -->
+            <div class="card-shell reveal-up">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-robot project-icon"></i>
+                  <span class="project-date">Feb 2026 – Present</span>
                 </div>
-                
-                <div class="glass-card hover-glow reveal-up">
-                    <div class="timeline-header">
-                        <div>
-                            <h3 class="job-role">Engineer’s Degree in Computer Science</h3>
-                            <h4 class="company">Hanoi University of Civil Engineering</h4>
-                        </div>
-                        <div class="timeline-date">
-                            <span class="date-badge">Sep 2019 – Oct 2023</span>
-                        </div>
-                    </div>
-                    <ul class="timeline-tasks mt-4">
-                        <li><strong>GPA:</strong> 3.04/4.0</li>
-                        <li><strong>Award:</strong> 1st Prize in Student Scientific Research (Academic Year 2020–2021).</li>
-                    </ul>
+                <h3 class="project-title">AI / MLOps Pipeline</h3>
+                <p class="project-desc">
+                  Architected an MLOps pipeline for the continuous training and
+                  automated fine-tuning of YOLO object detection models.
+                  Established automated feedback loops for edge-case data.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">MLOps</span>
+                  <span class="tag">YOLO</span>
+                  <span class="tag">Label Studio</span>
+                  <span class="tag">MinIO</span>
                 </div>
+              </div>
             </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact section-padding">
-            <div class="container">
-                <div class="contact-card glass-card reveal">
-                    <h2 class="section-title text-center">Let's Connect</h2>
-                    <p class="text-center contact-subtitle">I'm currently open to new opportunities</p>
-                    
-                    <div class="social-links">
-                        <a href="mailto:hungtrieu0701@gmail.com" class="social-btn group">
-                            <i class="fas fa-envelope"></i>
-                            <span>Email Me</span>
-                        </a>
-                        <a href="https://linkedin.com/in/hungtrieu07" target="_blank" rel="noopener noreferrer" class="social-btn group">
-                            <i class="fab fa-linkedin"></i>
-                            <span>LinkedIn</span>
-                        </a>
-                        <a href="https://github.com/hungtrieu07" target="_blank" rel="noopener noreferrer" class="social-btn group">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
+            <!-- Project 2 -->
+            <div class="card-shell reveal-up" style="transition-delay: 100ms">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-file-text project-icon"></i>
+                  <span class="project-date">Aug 2025 – Present</span>
                 </div>
+                <h3 class="project-title">
+                  Intelligent Document Processing (IDP)
+                </h3>
+                <p class="project-desc">
+                  Engineered an automated OCR pipeline to digitize and index
+                  high volumes of scanned documents. Built a scalable FastAPI
+                  backend for concurrent file uploads.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">VietOCR</span>
+                  <span class="tag">DeepSeek-OCR</span>
+                </div>
+              </div>
             </div>
-        </section>
+
+            <!-- Project 3 -->
+            <div class="card-shell reveal-up" style="transition-delay: 200ms">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-video-camera project-icon"></i>
+                  <span class="project-date">Jan 2024 – Present</span>
+                </div>
+                <h3 class="project-title">
+                  <a
+                    href="https://vms247.aiacademy.edu.vn/vi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    Video Management System <i class="ph ph-arrow-up-right"></i>
+                  </a>
+                </h3>
+                <p class="project-desc">
+                  Architected a comprehensive AI surveillance system
+                  implementing Fire/Smoke Detection, PPE Compliance, and Human
+                  Action Recognition.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">NVIDIA DeepStream</span>
+                  <span class="tag">Linux</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="card-shell reveal-up">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-users project-icon"></i>
+                  <span class="project-date">Feb 2024 – Jun 2024</span>
+                </div>
+                <h3 class="project-title">Face Attendance System (FAIA)</h3>
+                <p class="project-desc">
+                  Developed a mass attendance system for factories capable of
+                  recognizing 500+ employees using Milvus for rapid face
+                  matching and Anti-Spoofing algorithms.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">Docker</span>
+                  <span class="tag">Milvus</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="card-shell reveal-up" style="transition-delay: 100ms">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-car-profile project-icon"></i>
+                  <span class="project-date">May 2023 – Mar 2024</span>
+                </div>
+                <h3 class="project-title">Vehicle Detection System (VDS)</h3>
+                <p class="project-desc">
+                  Built a traffic monitoring solution for highway surveillance,
+                  featuring vehicle counting, classification, and speed
+                  estimation.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">TorchServe</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">PyQT5</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="card-shell reveal-up" style="transition-delay: 200ms">
+              <div class="project-card card-core">
+                <div class="project-header">
+                  <i class="ph ph-file-pdf project-icon"></i>
+                  <span class="project-date">Feb 2024 – Apr 2024</span>
+                </div>
+                <h3 class="project-title">Customs Declaration Extraction</h3>
+                <p class="project-desc">
+                  Automated data entry from customs forms parsing unstructured
+                  text into structured JSON formats for database entry.
+                </p>
+                <div class="project-tech">
+                  <span class="tag">PaddleOCR</span>
+                  <span class="tag">OpenCV</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="education section-padding">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 class="section-title">Education & Awards</h2>
+            <div class="heading-line"></div>
+          </div>
+
+          <div class="card-shell hover-glow reveal-up">
+            <div class="card-core">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="job-role">
+                    Engineer’s Degree in Computer Science
+                  </h3>
+                  <h4 class="company">Hanoi University of Civil Engineering</h4>
+                </div>
+                <div class="timeline-date">
+                  <span class="date-badge">2019 – 2023</span>
+                  <span class="location"
+                    ><i class="ph ph-map-pin"></i> Hanoi, Vietnam</span
+                  >
+                </div>
+              </div>
+              <ul class="timeline-tasks mt-4">
+                <li>
+                  GPA: 3.14/4 – Thesis: Information Extraction from Scanned
+                  Identity Documents using Deep Learning.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section-padding">
+        <div class="container">
+          <div class="contact-card card-shell reveal">
+            <div class="card-core">
+              <h2 class="section-title text-center">Let's Connect</h2>
+              <p class="text-center contact-subtitle">
+                I'm currently open to new opportunities
+              </p>
+
+              <div class="social-links">
+                <a
+                  href="mailto:hungtrieu0701@gmail.com"
+                  class="social-btn group"
+                >
+                  <i class="ph ph-envelope-simple"></i>
+                  <span>Email Me</span>
+                </a>
+                <a
+                  href="https://linkedin.com/in/hungtrieu07"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn group"
+                >
+                  <i class="ph ph-linkedin-logo"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  href="https://github.com/hungtrieu07"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn group"
+                >
+                  <i class="ph ph-github-logo"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <div class="container text-center">
-            <p>&copy; 2026 Trieu Viet Hung. Built with code and visually crafted.</p>
-        </div>
+      <div class="container text-center">
+        <p>
+          &copy; 2026 Trieu Viet Hung. Built with code and visually crafted.
+        </p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
